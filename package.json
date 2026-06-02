@@ -1,8 +1,27 @@
 {
   "name": "gsap-skills",
-  "version": "0.0.0",
-  "private": true,
+  "version": "1.0.0",
+  "description": "GSAP effects library (55 demos) and Motion Crafted showcase, aligned with official gsap-skills",
   "type": "module",
+  "license": "MIT",
+  "author": "metahubaifeel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/metahubaifeel/gsap-skills.git"
+  },
+  "homepage": "https://github.com/metahubaifeel/gsap-skills#readme",
+  "bugs": {
+    "url": "https://github.com/metahubaifeel/gsap-skills/issues"
+  },
+  "keywords": [
+    "gsap",
+    "greensock",
+    "scrolltrigger",
+    "animation",
+    "vite",
+    "demo",
+    "gsap-skills"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
