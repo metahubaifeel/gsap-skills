@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GSAP Effects Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/library/library.css" />
+  </head>
+  <body>
+    <div class="lib-app">
+      <aside class="lib-sidebar" id="lib-sidebar">
+        <div class="lib-sidebar-head">
+          <a href="/" class="lib-logo">
+            <svg width="24" height="24" viewBox="0 0 28 28"><rect width="28" height="28" rx="6" fill="#0ae448"/><path d="M8 14L12 18L20 10" stroke="#0a0a0f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div>
+              <strong>GSAP Library</strong>
+              <small>Effects Catalog</small>
+            </div>
+          </a>
+          <input type="search" id="lib-search" class="lib-search" placeholder="搜索效果…" />
+        </div>
+        <nav class="lib-nav" id="lib-nav"></nav>
+        <div class="lib-sidebar-foot">
+          <a href="/showcase.html">完整 Showcase →</a>
+          <a href="https://github.com/greensock/gsap-skills" target="_blank" rel="noopener">gsap-skills</a>
+        </div>
+      </aside>
+
+      <main class="lib-main">
+        <header class="lib-header">
+          <button type="button" class="lib-toggle" id="lib-toggle" aria-label="Toggle sidebar">☰</button>
+          <div class="lib-header-text">
+            <a class="lib-skill-tag" id="lib-skill" href="#" target="_blank" rel="noopener">gsap-core</a>
+            <h1 id="lib-title">—</h1>
+            <p id="lib-desc">—</p>
+          </div>
+          <div class="lib-header-actions">
+            <span class="lib-counter" id="lib-counter">1 / 55</span>
+            <button type="button" class="lib-action" id="lib-prev" title="上一个 (←)">←</button>
+            <button type="button" class="lib-action" id="lib-replay" title="重播 (R)">↺</button>
+            <button type="button" class="lib-action" id="lib-next" title="下一个 (→)">→</button>
+          </div>
+        </header>
+
+        <div class="lib-content">
+          <section class="lib-preview">
+            <div class="lib-stage" id="lib-stage"></div>
+          </section>
+          <aside class="lib-code-panel">
+            <div class="lib-code-head">
+              <span>Code</span>
+              <button type="button" class="lib-copy" id="lib-copy">Copy</button>
+            </div>
+            <pre><code id="lib-code"></code></pre>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/library/main.js"></script>
+    <script>
+      document.getElementById("lib-copy")?.addEventListener("click", () => {
+        const code = document.getElementById("lib-code")?.textContent;
+        if (code) navigator.clipboard.writeText(code);
+      });
+      document.getElementById("lib-skill")?.addEventListener("click", (e) => {
+        if (e.target.tagName === "A") return;
+      });
+    </script>
+  </body>
+</html>

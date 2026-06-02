@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GSAP Showcase — Motion Crafted</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true">
+      <div class="cursor-dot"></div>
+      <div class="cursor-ring"></div>
+    </div>
+
+    <nav class="nav">
+      <a href="/" class="nav-logo">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect width="28" height="28" rx="6" fill="#0ae448" />
+          <path d="M8 14L12 18L20 10" stroke="#0a0a0f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>GSAP Showcase</span>
+      </a>
+      <div class="nav-links">
+        <a href="#manifesto">Manifesto</a>
+        <a href="#showcase">ScrollTrigger</a>
+        <a href="#features">Plugins</a>
+        <a href="#journey">Journey</a>
+        <a href="#explore">Explore</a>
+        <a href="/">Library</a>
+      </div>
+      <a href="https://gsap.com" target="_blank" rel="noopener" class="nav-cta magnetic">Get GSAP</a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+        <div class="hero-float hero-float-1">Timeline</div>
+        <div class="hero-float hero-float-2">ScrollTrigger</div>
+        <div class="hero-float hero-float-3">SplitText</div>
+        <div class="hero-float hero-float-4">Flip</div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">GreenSock Animation Platform · 100% Free</p>
+        <h1 class="hero-title">
+          <span class="hero-line">Motion</span>
+          <span class="hero-line hero-line-accent">Crafted</span>
+          <span class="hero-line">with Precision</span>
+        </h1>
+        <p class="hero-scramble">The industry standard for web animation</p>
+        <p class="hero-desc">
+          从微交互到整页滚动叙事 — Timelines、ScrollTrigger、SplitText、SVG 插件、Physics，
+          一套 API 驱动所有框架。Webflow 收购后，全部插件免费开放商用。
+        </p>
+        <div class="hero-actions">
+          <a href="#showcase" class="btn btn-primary magnetic">开始滚动体验</a>
+          <a href="/" class="btn btn-ghost magnetic">打开效果图书馆</a>
+        </div>
+        <div class="hero-badges">
+          <span class="hero-badge">React · Vue · Svelte</span>
+          <span class="hero-badge">60 FPS</span>
+          <span class="hero-badge">MIT Skills</span>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <section class="marquee-section" aria-hidden="true">
+      <div class="marquee-row marquee-row-1">
+        <div class="marquee-inner">
+          <span>gsap.to()</span><span>ScrollTrigger</span><span>SplitText</span><span>DrawSVG</span><span>MorphSVG</span><span>Flip</span><span>Draggable</span><span>MotionPath</span><span>Physics2D</span><span>CustomEase</span>
+          <span>gsap.to()</span><span>ScrollTrigger</span><span>SplitText</span><span>DrawSVG</span><span>MorphSVG</span><span>Flip</span><span>Draggable</span><span>MotionPath</span><span>Physics2D</span><span>CustomEase</span>
+        </div>
+      </div>
+      <div class="marquee-row marquee-row-2">
+        <div class="marquee-inner">
+          <span>Timeline</span><span>matchMedia</span><span>autoAlpha</span><span>stagger</span><span>scrub</span><span>pin</span><span>batch</span><span>quickTo</span><span>useGSAP</span><span>gsap.context()</span>
+          <span>Timeline</span><span>matchMedia</span><span>autoAlpha</span><span>stagger</span><span>scrub</span><span>pin</span><span>batch</span><span>quickTo</span><span>useGSAP</span><span>gsap.context()</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="stat">
+        <span class="stat-num" data-target="12" data-suffix="M+">0</span>
+        <span class="stat-label">Sites Powered</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="40" data-suffix="+">0</span>
+        <span class="stat-label">Plugins Free</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="55" data-suffix="">0</span>
+        <span class="stat-label">Library Demos</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="60" data-suffix="+">0</span>
+        <span class="stat-label">FPS Target</span>
+      </div>
+    </section>
+
+    <!-- Manifesto -->
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-inner">
+        <span class="section-tag">SplitText · Mask Reveal</span>
+        <h2 class="manifesto-title">Animation should feel<br/><em>inevitable</em>, not decorative.</h2>
+        <p class="manifesto-body">
+          GSAP 把 transform 和 opacity 留在 compositor 层，Timeline 让你像剪辑视频一样编排动画，
+          ScrollTrigger 把滚动变成叙事进度条。这不是「加个 transition」，而是<strong>可暂停、可反向、可 seek</strong>的运行时控制。
+        </p>
+        <div class="manifesto-pillars">
+          <div class="pillar"><span>01</span><h3>Performance</h3><p>优先 x / y / scale / rotation，避免 layout thrashing</p></div>
+          <div class="pillar"><span>02</span><h3>Control</h3><p>Timeline labels、position 参数、嵌套编排</p></div>
+          <div class="pillar"><span>03</span><h3>Access</h3><p>matchMedia + prefers-reduced-motion 自动降级</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parallax depth -->
+    <section class="parallax-section">
+      <div class="parallax-bg">
+        <div class="parallax-layer pl-back"></div>
+        <div class="parallax-layer pl-mid"></div>
+        <div class="parallax-layer pl-front"></div>
+      </div>
+      <div class="parallax-content">
+        <span class="section-tag">ScrollTrigger Scrub</span>
+        <h2>Parallax depth<br/>without the jank</h2>
+        <p>多层视差由 scroll 进度驱动，ease: none 保证 1:1 映射。</p>
+      </div>
+    </section>
+
+    <!-- Pinned showcase -->
+    <section class="showcase" id="showcase">
+      <div class="showcase-pin">
+        <div class="showcase-inner">
+          <div class="showcase-text">
+            <span class="section-tag">ScrollTrigger · Pin · Scrub</span>
+            <h2 class="showcase-heading">Scroll-driven<br/>storytelling</h2>
+            <p class="showcase-desc">
+              固定视口、绑定滚动进度、逐帧 scrub — 这是现代 landing page 的标配能力。
+              继续向下滚，看三张能力卡片依次高亮。
+            </p>
+            <ul class="showcase-list">
+              <li>pin 父容器，动画子元素</li>
+              <li>scrub 数字控制平滑延迟</li>
+              <li>timeline + ScrollTrigger 顶层挂载</li>
+            </ul>
+          </div>
+          <div class="showcase-visual">
+            <div class="showcase-card card-1">
+              <div class="card-icon">⚡</div>
+              <h3>Performance</h3>
+              <p>Compositor-only transforms · quickTo for pointers</p>
+            </div>
+            <div class="showcase-card card-2">
+              <div class="card-icon">🎯</div>
+              <h3>Precision</h3>
+              <p>Position params · labels · nested timelines</p>
+            </div>
+            <div class="showcase-card card-3">
+              <div class="card-icon">🔄</div>
+              <h3>Control</h3>
+              <p>play · pause · reverse · progress(0.5)</p>
+            </div>
+          </div>
+          <div class="showcase-progress">
+            <div class="progress-bar"></div>
+            <div class="progress-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+      <div class="features-header">
+        <span class="section-tag">Plugins · All Free</span>
+        <h2 class="features-title">Everything included.<br/>Nothing held back.</h2>
+        <p class="features-sub">Webflow 收购后，Former Club 插件全部开源免费 — SplitText、MorphSVG 等直接从 npm 安装。</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card"><div class="feature-num">01</div><h3>SplitText</h3><p>字符 / 词 / 行级动画，mask reveal，aria 无障碍。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">02</div><h3>DrawSVG</h3><p>描边绘制与擦除，logo 入场、信息图叙事。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">03</div><h3>Flip</h3><p>FLIP 布局过渡，列表重排、filter 切换零闪烁。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">04</div><h3>MorphSVG</h3><p>路径变形，点数不必匹配，icon  morph 丝滑。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">05</div><h3>MotionPath</h3><p>沿 SVG 路径运动，autoRotate 切线对齐。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">06</div><h3>Draggable</h3><p>拖拽 + Inertia 惯性，bounds 约束，touch 友好。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">07</div><h3>ScrambleText</h3><p>解码式文字 reveal，loading 态、cyber 风格标题。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">08</div><h3>CustomEase</h3><p>贝塞尔 & SVG 路径缓动，brand motion 曲线。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">09</div><h3>ScrollSmoother</h3><p>平滑滚动 wrapper，配合 ScrollTrigger 原生集成。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">10</div><h3>Observer</h3><p>统一 swipe / wheel 方向输入，手势驱动 UI。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">11</div><h3>Physics2D</h3><p>抛物线、重力、velocity — 游戏化 micro-interaction。</p><div class="feature-glow"></div></article>
+        <article class="feature-card"><div class="feature-num">12</div><h3>ScrollTo</h3><p>平滑 scrollIntoView，anchor 导航动画。</p><div class="feature-glow"></div></article>
+      </div>
+    </section>
+
+    <!-- Flip interactive -->
+    <section class="flip-section">
+      <div class="flip-inner">
+        <div class="flip-copy">
+          <span class="section-tag">Flip Plugin</span>
+          <h2>Layout shifts,<br/>animated.</h2>
+          <p>getState → 改 DOM → Flip.from。点击按钮打乱卡片顺序，看 FLIP 如何保持视觉连续。</p>
+          <button type="button" class="btn btn-primary magnetic flip-shuffle-btn">Shuffle cards</button>
+        </div>
+        <div class="flip-grid">
+          <div class="flip-card" style="--hue:140">Design</div>
+          <div class="flip-card" style="--hue:240">Develop</div>
+          <div class="flip-card" style="--hue:320">Deploy</div>
+          <div class="flip-card" style="--hue:45">Iterate</div>
+          <div class="flip-card" style="--hue:190">Measure</div>
+          <div class="flip-card" style="--hue:280">Scale</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey pinned timeline -->
+    <section class="journey" id="journey">
+      <div class="journey-pin">
+        <div class="journey-layout">
+          <div class="journey-intro">
+            <span class="section-tag">Pinned Timeline</span>
+            <h2>From tween<br/>to masterpiece</h2>
+            <p>滚动驱动五步旅程 — 模拟从第一个 gsap.to 到完整 ScrollTrigger 项目的成长路径。</p>
+          </div>
+          <div class="journey-track">
+            <div class="journey-step js-step" data-step="1">
+              <span class="js-num">01</span>
+              <h3>Core Tweens</h3>
+              <p>gsap.to / from / stagger / ease</p>
+            </div>
+            <div class="journey-step js-step" data-step="2">
+              <span class="js-num">02</span>
+              <h3>Timelines</h3>
+              <p>sequence · labels · position params</p>
+            </div>
+            <div class="journey-step js-step" data-step="3">
+              <span class="js-num">03</span>
+              <h3>ScrollTrigger</h3>
+              <p>pin · scrub · batch · snap</p>
+            </div>
+            <div class="journey-step js-step" data-step="4">
+              <span class="js-num">04</span>
+              <h3>Plugins</h3>
+              <p>SplitText · Flip · SVG suite</p>
+            </div>
+            <div class="journey-step js-step" data-step="5">
+              <span class="js-num">05</span>
+              <h3>Production</h3>
+              <p>matchMedia · cleanup · 60fps</p>
+            </div>
+          </div>
+          <div class="journey-progress"><div class="journey-progress-fill"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="testimonials-header">
+        <span class="section-tag">ScrollTrigger.batch</span>
+        <h2>Built for teams<br/>who ship motion</h2>
+      </div>
+      <div class="testimonials-grid">
+        <blockquote class="testimonial-card"><p>「Timeline 比 CSS animation 强在能 pause / reverse / seek — 做交互原型简直降维打击。」</p><footer>— Frontend Lead</footer></blockquote>
+        <blockquote class="testimonial-card"><p>「ScrollTrigger 的 pin + scrub 是我们 agency landing 的默认起手式。」</p><footer>— Creative Dev</footer></blockquote>
+        <blockquote class="testimonial-card"><p>「SplitText + batch 入场，一行 stagger 搞定整屏文字动画。」</p><footer>— UI Engineer</footer></blockquote>
+        <blockquote class="testimonial-card"><p>「useGSAP 的 scope 和 cleanup 让 React 项目不再泄漏 ScrollTrigger。」</p><footer>— React Specialist</footer></blockquote>
+        <blockquote class="testimonial-card"><p>「Flip 做 filter grid 重排，比手写 FLIP 数学省心太多。」</p><footer>— Interaction Designer</footer></blockquote>
+        <blockquote class="testimonial-card"><p>「gsap-skills 教 AI 写动画 — 终于不用 review 一堆 left/top 了。」</p><footer>— OSS Maintainer</footer></blockquote>
+      </div>
+    </section>
+
+    <!-- Code showcase -->
+    <section class="code-section">
+      <div class="code-inner">
+        <div class="code-copy">
+          <span class="section-tag">Canonical Pattern</span>
+          <h2>The GSAP way</h2>
+          <p>官方推荐结构：registerPlugin → timeline defaults → ScrollTrigger 挂顶层 → matchMedia 响应式。</p>
+        </div>
+        <pre class="code-block"><code><span class="c-dim">// 1. Register once</span>
+<span class="c-key">import</span> { gsap } <span class="c-key">from</span> <span class="c-str">"gsap"</span>;
+<span class="c-key">import</span> { ScrollTrigger } <span class="c-key">from</span> <span class="c-str">"gsap/ScrollTrigger"</span>;
+gsap.registerPlugin(ScrollTrigger);
+
+<span class="c-dim">// 2. Timeline + ScrollTrigger (top-level)</span>
+<span class="c-key">const</span> tl = gsap.timeline({
+  defaults: { duration: <span class="c-num">0.6</span>, ease: <span class="c-str">"power2.out"</span> },
+  scrollTrigger: {
+    trigger: <span class="c-str">".section"</span>,
+    start: <span class="c-str">"top top"</span>,
+    end: <span class="c-str">"+=2000"</span>,
+    pin: <span class="c-num">true</span>,
+    scrub: <span class="c-num">1</span>
+  }
+});
+tl.to(<span class="c-str">".panel"</span>, { x: <span class="c-num">120</span> })
+  .to(<span class="c-str">".title"</span>, { autoAlpha: <span class="c-num">1</span> }, <span class="c-str">"&lt;0.2"</span>);
+
+<span class="c-dim">// 3. Responsive + a11y</span>
+<span class="c-key">let</span> mm = gsap.matchMedia();
+mm.add(<span class="c-str">"(prefers-reduced-motion: reduce)"</span>, () => {
+  gsap.set(<span class="c-str">".panel"</span>, { clearProps: <span class="c-str">"all"</span> });
+});</code></pre>
+      </div>
+    </section>
+
+    <!-- Draggable strip -->
+    <section class="drag-section">
+      <div class="drag-header">
+        <span class="section-tag">Draggable · Inertia</span>
+        <h2>Drag the reel</h2>
+        <p>横向拖拽卡片带 — 释放后惯性滑动。Desktop 可拖，Mobile 可滑。</p>
+      </div>
+      <div class="drag-viewport">
+        <div class="drag-track">
+          <div class="drag-card"><span>Core</span><p>gsap.to()</p></div>
+          <div class="drag-card"><span>Timeline</span><p>sequence</p></div>
+          <div class="drag-card"><span>Scroll</span><p>ScrollTrigger</p></div>
+          <div class="drag-card"><span>Text</span><p>SplitText</p></div>
+          <div class="drag-card"><span>SVG</span><p>DrawSVG</p></div>
+          <div class="drag-card"><span>Path</span><p>MotionPath</p></div>
+          <div class="drag-card"><span>Flip</span><p>FLIP</p></div>
+          <div class="drag-card"><span>Drag</span><p>Draggable</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal scroll -->
+    <section class="horizontal-section" id="explore">
+      <div class="horizontal-pin">
+        <div class="horizontal-header">
+          <span class="section-tag">Horizontal · containerAnimation</span>
+          <h2>Explore the ecosystem</h2>
+          <p class="horizontal-sub">垂直滚动驱动水平内容 — ease 必须为 none。</p>
+        </div>
+        <div class="horizontal-track">
+          <div class="horizontal-panel"><div class="panel-content"><span class="panel-num">01</span><h3>Timelines</h3><p>顺序、重叠、label — 动画剪辑台。</p></div><div class="panel-visual panel-visual-1"><div class="panel-tag">gsap.timeline()</div></div></div>
+          <div class="horizontal-panel"><div class="panel-content"><span class="panel-num">02</span><h3>ScrollTrigger</h3><p>pin、scrub、batch、snap — 滚动即进度。</p></div><div class="panel-visual panel-visual-2"><div class="panel-tag">scrub: 1</div></div></div>
+          <div class="horizontal-panel"><div class="panel-content"><span class="panel-num">03</span><h3>React / Vue</h3><p>useGSAP、gsap.context() — 挂载与 revert。</p></div><div class="panel-visual panel-visual-3"><div class="panel-tag">scope: ref</div></div></div>
+          <div class="horizontal-panel"><div class="panel-content"><span class="panel-num">04</span><h3>matchMedia</h3><p>断点 + reduced-motion 自动 revert。</p></div><div class="panel-visual panel-visual-4"><div class="panel-tag">mm.revert()</div></div></div>
+          <div class="horizontal-panel"><div class="panel-content"><span class="panel-num">05</span><h3>gsap.utils</h3><p>mapRange、clamp、pipe — 输入映射神器。</p></div><div class="panel-visual panel-visual-5"><div class="panel-tag">distribute()</div></div></div>
+          <div class="horizontal-panel"><div class="panel-content"><span class="panel-num">06</span><h3>gsap-skills</h3><p>官方 AI Skills — Cursor / Claude / Copilot。</p></div><div class="panel-visual panel-visual-6"><div class="panel-tag">55 demos</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Morph + SVG -->
+    <section class="svg-section">
+      <div class="svg-content">
+        <span class="section-tag">DrawSVG · MorphSVG · MotionPath</span>
+        <h2>SVG is a playground</h2>
+        <p>描边绘制、形状 morph、沿路径运动 — 滚动进度同步驱动。</p>
+      </div>
+      <div class="svg-stage">
+        <svg class="draw-svg" viewBox="0 0 800 400" fill="none">
+          <path class="draw-path draw-path-1" d="M50 200 C150 50, 250 350, 400 200 S650 50, 750 200" stroke="#0ae448" stroke-width="3" stroke-linecap="round"/>
+          <path class="draw-path draw-path-2" d="M100 300 Q400 100, 700 300" stroke="#6366f1" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+          <path class="draw-path draw-path-3" d="M400 80 L480 200 L400 320 L320 200 Z" stroke="#ec4899" stroke-width="2" fill="rgba(236,72,153,0.08)"/>
+          <circle class="motion-dot" r="8" fill="#0ae448"/>
+        </svg>
+        <div class="morph-stage">
+          <svg viewBox="0 0 120 120" class="morph-svg">
+            <path class="morph-shape" d="M60 15 L105 60 L60 105 L15 60 Z" fill="#0ae448"/>
+          </svg>
+          <button type="button" class="btn btn-ghost morph-btn magnetic">Morph shape</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Library promo -->
+    <section class="library-promo">
+      <div class="library-inner">
+        <div class="library-copy">
+          <span class="section-tag">Effects Library</span>
+          <h2>55 interactive demos.<br/>One click each.</h2>
+          <p>想逐个拆 API 看？效果图书馆按 gsap-skills 分类，每个效果可重播、可复制代码。</p>
+          <a href="/" class="btn btn-primary btn-lg magnetic">打开图书馆 →</a>
+        </div>
+        <div class="library-preview">
+          <a href="/#split-chars" class="lib-preview-card">SplitText</a>
+          <a href="/#st-pin" class="lib-preview-card">Pin</a>
+          <a href="/#flip" class="lib-preview-card">Flip</a>
+          <a href="/#draw-svg" class="lib-preview-card">DrawSVG</a>
+          <a href="/#draggable" class="lib-preview-card">Draggable</a>
+          <a href="/#quickto" class="lib-preview-card">quickTo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="faq-inner">
+        <div class="faq-header">
+          <span class="section-tag">FAQ</span>
+          <h2>Common questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>GSAP 还收费吗？</summary>
+            <p>不。Webflow 收购后全部插件免费，包括 SplitText、MorphSVG。npm install gsap 即可。</p>
+          </details>
+          <details class="faq-item">
+            <summary>和 Framer Motion / CSS 比？</summary>
+            <p>GSAP 框架无关、Timeline 控制力强、ScrollTrigger 是行业标杆。CSS 适合简单 hover；复杂滚动叙事选 GSAP。</p>
+          </details>
+          <details class="faq-item">
+            <summary>React 里怎么用？</summary>
+            <p>推荐 @gsap/react 的 useGSAP，传 scope ref，自动 cleanup。或 gsap.context() + revert。</p>
+          </details>
+          <details class="faq-item">
+            <summary>gsap-skills 是什么？</summary>
+            <p>GreenSock 官方 AI Skills，教 Cursor / Claude 等按最佳实践写 GSAP。本项目的 Library 即基于它构建。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="cta-inner">
+        <h2 class="cta-title">Ready to animate?</h2>
+        <p class="cta-desc">两行命令，开启 compositor-friendly 动画之旅。</p>
+        <div class="cta-code">
+          <code>npm install gsap</code>
+          <button type="button" class="copy-btn magnetic" aria-label="Copy">Copy</button>
+        </div>
+        <div class="cta-actions">
+          <a href="https://gsap.com" target="_blank" rel="noopener" class="btn btn-primary btn-lg magnetic">Visit gsap.com</a>
+          <a href="https://github.com/greensock/gsap-skills" target="_blank" rel="noopener" class="btn btn-ghost btn-lg magnetic">Star gsap-skills</a>
+        </div>
+      </div>
+      <div class="cta-orbs"><div class="cta-orb"></div><div class="cta-orb"></div></div>
+    </section>
+
+    <footer class="footer footer-rich">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>GSAP Showcase</strong>
+          <p>Motion Crafted demo · built with official gsap-skills</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="/">Effects Library</a>
+          <a href="#showcase">ScrollTrigger</a>
+          <a href="#journey">Journey</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="https://gsap.com/docs" target="_blank" rel="noopener">Documentation</a>
+          <a href="https://github.com/greensock/gsap-skills" target="_blank" rel="noopener">gsap-skills</a>
+          <a href="https://gsap.com/community/" target="_blank" rel="noopener">Community</a>
+        </div>
+        <div class="footer-col">
+          <h4>Install</h4>
+          <code class="footer-code">npm install gsap</code>
+        </div>
+      </div>
+      <p class="footer-copy">© Demo · Not affiliated with GreenSock. GSAP is a trademark of GreenSock, Inc.</p>
+    </footer>
+
+    <script type="module" src="/src/showcase.js"></script>
+  </body>
+</html>
