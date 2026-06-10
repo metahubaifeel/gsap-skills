@@ -15,7 +15,17 @@
 | **效果图书馆** | 按 API / 插件分类，逐个预览、重播、复制代码 |
 | **Motion Crafted Showcase** | 整页滚动动画落地页（Hero、Pin、横向滚动、SVG 等） |
 
-> 若已配置 GitHub Pages，访问：`https://metahubaifeel.github.io/gsap-skills/`（图书馆）与 `.../showcase.html`（Showcase）。
+> 在线地址（需先开启 GitHub Pages）：`https://metahubaifeel.github.io/gsap-skills/`（图书馆）与 `.../showcase.html`（Showcase）。
+
+### GitHub Pages 部署（一次性设置）
+
+Workflow 已在 `.github/workflows/pages.yml` 中配置好；若 Actions 报 `Failed to create deployment (status: 404)`，说明 **Pages 尚未在仓库里启用**：
+
+1. 打开 [Settings → Pages](https://github.com/metahubaifeel/gsap-skills/settings/pages)
+2. **Build and deployment → Source** 选 **GitHub Actions**（不要选 Deploy from a branch）
+3. 回到 [Actions](https://github.com/metahubaifeel/gsap-skills/actions) → **Deploy GitHub Pages** → **Re-run all jobs**
+
+仓库 Settings → Actions → General 里，Workflow permissions 建议设为 **Read and write permissions**。
 
 ## 本地运行
 
